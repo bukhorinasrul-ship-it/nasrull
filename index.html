@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nasrul</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2563eb'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-sans text-gray-700">
+
+<!-- ================= HEADER ================= -->
+<header class="fixed w-full bg-white shadow z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold text-primary">orangeport</h1>
+    <nav class="hidden md:flex gap-6 font-medium">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#project">Project</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="h-screen bg-cover bg-center flex items-center"
+style="background-image:url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');">
+  <div class="bg-black/60 w-full h-full flex items-center">
+    <div class="max-w-7xl mx-auto px-6 text-white">
+      <h2 class="text-5xl font-bold mb-4">Creative Digital Agency</h2>
+      <p class="mb-6 max-w-xl">Kami membantu bisnis berkembang melalui desain dan teknologi modern.</p>
+      <button class="bg-primary px-6 py-3 rounded text-white hover:bg-orange-600">
+        Get Started
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-20 max-w-7xl mx-auto px-6">
+  <h3 class="text-3xl font-bold text-center mb-8">About Us</h3>
+  <p class="text-center max-w-3xl mx-auto">
+    Kami adalah tim profesional dengan pengalaman dalam pengembangan web,
+    UI/UX, branding, dan solusi digital modern.
+  </p>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="bg-gray-100 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-12">Services</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded shadow">
+        <h4 class="font-bold text-xl mb-2">Web Development</h4>
+        <p>Membangun website cepat dan modern.</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        <h4 class="font-bold text-xl mb-2">UI/UX Design</h4>
+        <p>Desain profesional dan user-friendly.</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        <h4 class="font-bold text-xl mb-2">Branding</h4>
+        <p>Menciptakan identitas bisnis yang kuat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section class="py-20 max-w-7xl mx-auto px-6">
+  <h3 class="text-3xl font-bold text-center mb-12">Features</h3>
+  <div class="grid md:grid-cols-4 gap-6 text-center">
+    <div>🚀 Fast</div>
+    <div>🔒 Secure</div>
+    <div>🎨 Modern</div>
+    <div>📱 Responsive</div>
+  </div>
+</section>
+
+<!-- ================= PROJECT ================= -->
+<section id="project" class="bg-gray-100 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-12">Projects</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="rounded shadow">
+      <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" class="rounded shadow">
+      <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f" class="rounded shadow">
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section class="py-20 max-w-7xl mx-auto px-6">
+  <h3 class="text-3xl font-bold text-center mb-12">Our Team</h3>
+  <div class="grid md:grid-cols-3 gap-8 text-center">
+    <div>
+      <img class="rounded-full mx-auto mb-4" src="https://randomuser.me/api/portraits/men/32.jpg">
+      <h4 class="font-bold">John Doe</h4>
+      <p>CEO</p>
+    </div>
+    <div>
+      <img class="rounded-full mx-auto mb-4" src="https://randomuser.me/api/portraits/women/44.jpg">
+      <h4 class="font-bold">Jane Smith</h4>
+      <p>Designer</p>
+    </div>
+    <div>
+      <img class="rounded-full mx-auto mb-4" src="https://randomuser.me/api/portraits/men/55.jpg">
+      <h4 class="font-bold">Alex</h4>
+      <p>Developer</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing" class="bg-gray-100 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-12">Pricing</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded shadow text-center">
+        <h4 class="font-bold">Basic</h4>
+        <p class="text-3xl text-primary">$99</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow text-center border-2 border-primary">
+        <h4 class="font-bold">Pro</h4>
+        <p class="text-3xl text-primary">$199</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow text-center">
+        <h4 class="font-bold">Enterprise</h4>
+        <p class="text-3xl text-primary">$299</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIAL ================= -->
+<section class="py-20 max-w-7xl mx-auto px-6">
+  <h3 class="text-3xl font-bold text-center mb-12">Testimonials</h3>
+  <p class="text-center">"Pelayanan sangat profesional dan cepat!"</p>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="bg-gray-100 py-20 max-w-7xl mx-auto px-6">
+  <h3 class="text-3xl font-bold text-center mb-12">FAQ</h3>
+  <p class="text-center">Pertanyaan yang sering diajukan.</p>
+</section>
+
+<!-- ================= BLOG ================= -->
+<section class="py-20 max-w-7xl mx-auto px-6">
+  <h3 class="text-3xl font-bold text-center mb-12">Blog</h3>
+  <p class="text-center">Artikel terbaru seputar teknologi.</p>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="bg-gray-100 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-8">Contact Us</h3>
+    <form class="max-w-xl mx-auto space-y-4">
+      <input type="text" placeholder="Name" class="w-full p-3 border rounded">
+      <input type="email" placeholder="Email" class="w-full p-3 border rounded">
+      <textarea placeholder="Message" class="w-full p-3 border rounded"></textarea>
+      <button class="bg-primary text-white px-6 py-3 rounded w-full">Send</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-primary text-white text-center p-6">
+  © 2025 Orange Portfolio. All rights reserved.
+</footer>
+
+<!-- ================= SCROLL TO TOP BUTTON ================= -->
+<button id="topBtn"
+class="hidden fixed bottom-6 right-6 bg-primary text-white px-4 py-3 rounded-full shadow-lg">
+⬆
+</button>
+
+<script>
+const topBtn = document.getElementById("topBtn");
+
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 300) {
+    topBtn.classList.remove("hidden");
+  } else {
+    topBtn.classList.add("hidden");
+  }
+});
+
+topBtn.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+</script>
+
+</body>
+</html>
